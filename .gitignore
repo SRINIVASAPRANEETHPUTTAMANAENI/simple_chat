@@ -1,0 +1,22 @@
+# Ignore environment files
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VSCode config
+.vscode/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
